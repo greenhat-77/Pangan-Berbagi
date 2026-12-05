@@ -13,10 +13,10 @@
   * **Administrator:** Pengelola sistem yang bertanggung jawab atas verifikasi, pengawasan, serta operasional platform.
 
 ### Arah Desain
-Arah desain **PanganBerbagi** berfokus pada tampilan antarmuka yang bersih, segar, ramah pengguna, dan mudah dipahami oleh berbagai kalangan—mulai dari mitra donatur, penerima manfaat, konsumen umum, hingga relawan. Pendekatan visualnya memadukan nuansa hijau yang menenangkan dengan latar terang yang nyaman dibaca serta penekanan warna hijau gelap (*dark surface*) pada bagian aksi dan *footer*, sehingga alur berbagi pangan terasa cepat, jelas, dan meyakinkan.
+Arah desain **PanganBerbagi** berfokus pada tampilan antarmuka yang bersih, segar, ramah pengguna, dan mudah dipahami oleh berbagai kalangan mulai dari mitra donatur, penerima manfaat, konsumen umum, hingga relawan. Pendekatan visualnya memadukan nuansa hijau yang menenangkan dengan latar terang yang nyaman dibaca serta penekanan warna hijau gelap (*dark surface*) pada bagian aksi dan *footer*, sehingga alur berbagi pangan terasa cepat, jelas, dan meyakinkan.
 
 * **Gaya Visual:** Bergaya modern, bersih, dan hangat dengan perpaduan nuansa hijau segar, latar terang yang nyaman dibaca, serta permukaan gelap (*dark section*) untuk penekanan visual pada area penyaluran, pendaftaran relawan, dan *footer*.
-* **Suasana / *Mood*:** Segar, peduli, terpercaya, dan penuh harapan—selaras dengan misi mengurangi limbah pangan dan membantu sesama.
+* **Suasana / *Mood*:** Segar, peduli, terpercaya, dan penuh harapan selaras dengan misi mengurangi limbah pangan dan membantu sesama.
 * **Struktur Halaman:** Tata letak modular bertingkat yang teratur, mencakup *Hero section* dan ringkasan statistik, edukasi urgensi pangan, katalog makanan surplus, peta titik pangan dan pos komunitas, alur cara kerja, formulir penyaluran, modul relawan, hingga resep *zero-waste*.
 * **Hierarki:** Menggunakan kontras ukuran dan ketebalan huruf yang tegas pada judul, kartu informasi terpisah, serta lencana (*pill*/*badge*) singkat agar pengguna langsung menangkap inti informasi.
 * **UX (*Pengalaman Pengguna*):** Alur navigasi yang jelas dan langsung ke tujuan (*smooth scroll*), dilengkapi filter pencarian dan tahapan *checklist* keamanan pangan yang mudah diikuti tanpa membingungkan pengguna.
