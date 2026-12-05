@@ -27,15 +27,14 @@ const pos = [
   {name:'Pos Pangan Sekretariat RW 05 Beji',lat:-6.3640,lng:106.8300,pj:'Bu Hj. Siti',jam:'14:00–20:00',st:'Butuh pasokan makanan'},
   {name:'Pos Pangan Warung Mitra Cinere',lat:-6.3350,lng:106.7900,pj:'Bu Rina',jam:'15:00–21:00',st:'8 porsi siap diambil'},
   {name:'Pos Pangan Balai Warga Tebet',lat:-6.2260,lng:106.8530,pj:'Pak Anton',jam:'16:00–20:00',st:'10 porsi siap diambil'},
-  {name:'Pos Pangan Sekretariat RW Bintaro',lat:-6.2780,lng:106.7300,pj:'Bu Dewi',jam:'15:00–20:00',st:'Butuh pasokan makanan'},
-  {name:'Pos Pangan Warung Mitra Bekasi Barat',lat:-6.2350,lng:106.9900,pj:'Pak Joko',jam:'14:00–19:00',st:'6 porsi siap diambil'}
+  {name:'Pos Pangan Sekretariat RW Bintaro',lat:-6.2780,lng:106.7300,pj:'Bu Dewi',jam:'15:00–20:00',st:'Butuh pasokan makanan'}
 ];
 
 const missions = [
   {t:'15 Porsi Nasi Bento Ayam',from:'Bento Express Margonda',to:'Pos Pangan RW 05 Beji',km:'2.3',taken:false},
   {t:'20 Porsi Roti & Pastry',from:'Bakery Kenanga Depok',to:'Panti Asuhan Al-Ikhlas',km:'3.1',taken:false},
   {t:'12 Porsi Nasi Kotak Katering',from:'Katering Sari Rasa Bintaro',to:'Pos Pangan Sekretariat RW Bintaro',km:'1.8',taken:false},
-  {t:'30 Porsi Sayur & Lauk Matang',from:'Warung Mitra Bekasi Barat',to:'Pos Pangan Komunitas Bekasi',km:'4.2',taken:false}
+  {t:'30 Porsi Sayur & Lauk Matang',from:'Warung Makan Sederhana Tebet',to:'Pos Pangan Balai Warga Tebet',km:'4.2',taken:false}
 ];
 
 const $ = s => document.querySelector(s);
