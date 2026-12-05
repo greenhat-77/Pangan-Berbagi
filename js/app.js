@@ -190,6 +190,24 @@ const missions = [
     to: "Pos Pangan RW 05 Beji",
     km: "2.3",
   },
+  {
+    t: "10 kg Jeruk Sunkist Segar",
+    from: "Supermarket BuahKu Cinere",
+    to: "Pos Pangan Warung Mitra Cinere",
+    km: "1.8",
+  },
+  {
+    t: "25 Porsi Nasi Ayam Bakar",
+    from: "Katering Sari BSD",
+    to: "Pos Pangan Sekretariat RW Bintaro",
+    km: "11.2",
+  },
+  {
+    t: "5 Dus Biskuit & Pangan Kering",
+    from: "Gudang Logistik Cimanggis",
+    to: "Pos Pangan RW 05 Beji",
+    km: "7.5",
+  },
 ];
 
 const $ = (s) => document.querySelector(s),
