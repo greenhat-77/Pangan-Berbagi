@@ -32,7 +32,10 @@ const pos = [
 ];
 
 const missions = [
-  {t:'15 Porsi Nasi Bento Ayam',from:'Bento Express Margonda',to:'Pos Pangan RW 05 Beji',km:'2.3',taken:false}
+  {t:'15 Porsi Nasi Bento Ayam',from:'Bento Express Margonda',to:'Pos Pangan RW 05 Beji',km:'2.3',taken:false},
+  {t:'20 Porsi Roti & Pastry',from:'Bakery Kenanga Depok',to:'Panti Asuhan Al-Ikhlas',km:'3.1',taken:false},
+  {t:'12 Porsi Nasi Kotak Katering',from:'Katering Sari Rasa Bintaro',to:'Pos Pangan Sekretariat RW Bintaro',km:'1.8',taken:false},
+  {t:'30 Porsi Sayur & Lauk Matang',from:'Warung Mitra Bekasi Barat',to:'Pos Pangan Komunitas Bekasi',km:'4.2',taken:false}
 ];
 
 const $ = s => document.querySelector(s);
