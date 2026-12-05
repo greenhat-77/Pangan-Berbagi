@@ -16,7 +16,7 @@ const items = [
     lng: 106.8346,
     emo: "🍱",
     bg: "#fde9c9",
-    img: "assets/ayam teriyaki.jpg",
+    img: "asset/ayam teriyaki.jpg",
   },
   {
     id: 2,
@@ -32,7 +32,7 @@ const items = [
     lng: 106.824,
     emo: "🥐",
     bg: "#fbe3d2",
-    img: "assets/roti tawar.jpg",
+    img: "asset/roti tawar.jpg",
   },
   {
     id: 3,
@@ -46,7 +46,7 @@ const items = [
     lng: 106.783,
     emo: "🍊",
     bg: "#ffe8b8",
-    img: "assets/sunkist.jpg",
+    img: "asset/sunkist.jpg",
   },
   {
     id: 4,
@@ -62,7 +62,7 @@ const items = [
     lng: 106.818,
     emo: "🍛",
     bg: "#fcd9c4",
-    img: "assets/nasi padang.png",
+    img: "asset/nasi padang.png",
   },
   {
     id: 5,
@@ -76,7 +76,7 @@ const items = [
     lng: 106.883,
     emo: "📦",
     bg: "#e5eadf",
-    img: "assets/biskuit.jpg",
+    img: "asset/biskuit.jpg",
   },
   {
     id: 6,
@@ -92,7 +92,7 @@ const items = [
     lng: 106.845,
     emo: "🍩",
     bg: "#fbd5e5",
-    img: "assets/donat.jpg",
+    img: "asset/donat.jpg",
   },
   {
     id: 7,
@@ -108,7 +108,7 @@ const items = [
     lng: 106.806,
     emo: "🥬",
     bg: "#d6f0d9",
-    img: "assets/sayur.jpg",
+    img: "asset/sayur.jpg",
   },
   {
     id: 8,
@@ -122,7 +122,7 @@ const items = [
     lng: 106.6528,
     emo: "🍗",
     bg: "#fde2c4",
-    img: "assets/ayam bakar.jpg",
+    img: "asset/ayam bakar.jpg",
   },
   {
     id: 9,
@@ -138,7 +138,7 @@ const items = [
     lng: 106.999,
     emo: "🥖",
     bg: "#f9ddc8",
-    img: "assets/roti.jpg",
+    img: "asset/roti.jpg",
   },
 ];
 const pos = [
@@ -196,9 +196,12 @@ const $ = (s) => document.querySelector(s),
   rp = (n) => "Rp" + n.toLocaleString("id-ID");
 let user = JSON.parse(localStorage.getItem("pbUser") || "null"); // {role:'umum'|'panti', name}
 const modal = new bootstrap.Modal("#claimModal");
-const toast = (m) => {
+const toast = (m, isError = false) => {
+  const el = $("#toast");
+  el.classList.toggle("text-bg-danger", isError);
+  el.classList.toggle("text-bg-success", !isError);
   $("#toastMsg").textContent = m;
-  bootstrap.Toast.getOrCreateInstance("#toast").show();
+  bootstrap.Toast.getOrCreateInstance(el).show();
 };
 
 /* ===== Counter hero ===== */
@@ -283,120 +286,7 @@ function roleForm(after) {
           ? $("#rOrg").value || $("#rName").value
           : $("#rName").value,
     };
-    localStorage.setItem(
-      "pbUser",
-      JSON.stringify(user),
-    ); /* ===== Edukasi resep ===== */
-    const recipes = [
-      {
-        id: "puding",
-        emo: "🍞",
-        img: "assets/Puding Roti Tawar Karamel.jpg",
-        tag: "Roti sisa",
-        name: "Puding Roti Tawar Karamel",
-        desc: "Roti tawar keras jadi puding lembut dengan susu dan telur.",
-        time: "60 menit",
-        por: "6 porsi",
-        bahan: [
-          "6 lembar roti tawar yang mulai keras (±200 g)",
-          "500 ml susu cair",
-          "3 butir telur",
-          "80 g gula pasir",
-          "1 sdt vanila",
-          "Sejumput garam",
-          "Karamel: 3 sdm gula pasir + 2 sdm air",
-        ],
-        langkah: [
-          "Buat karamel: panaskan gula dan air di api kecil tanpa diaduk sampai kecokelatan, lalu tuang ke dasar loyang.",
-          "Sobek roti menjadi potongan kecil dan susun di atas karamel.",
-          "Kocok susu, telur, gula, vanila, dan garam sampai gula larut.",
-          "Tuang adonan ke roti dan diamkan 10 menit supaya roti meresap.",
-          "Kukus 35–40 menit (atau panggang au bain-marie 170°C selama 35–40 menit) sampai set dan tusuk gigi bersih.",
-          "Dinginkan, balik ke piring, dan sajikan hangat atau dingin.",
-        ],
-        tips: "Simpan di kulkas maksimal 2–3 hari. Roti yang sudah berjamur jangan dipakai.",
-      },
-      {
-        id: "bolu",
-        emo: "🍌",
-        img: "assets/Bolu Pisang dari Pisang Sisa.jpg",
-        tag: "Pisang sangat matang",
-        name: "Bolu Pisang dari Pisang Sisa",
-        desc: "Pisang berkulit menghitam justru paling manis untuk bolu.",
-        time: "70 menit",
-        por: "8 potong",
-        bahan: [
-          "3 pisang sangat matang (±300 g), lumatkan",
-          "2 butir telur",
-          "100 g gula (boleh dikurangi karena pisang sudah manis)",
-          "100 ml minyak sayur",
-          "200 g tepung terigu",
-          "1 sdt baking powder",
-          "1/2 sdt soda kue",
-          "Sejumput garam",
-        ],
-        langkah: [
-          "Panaskan oven 175°C dan olesi loyang dengan sedikit minyak.",
-          "Kocok telur dan gula sampai agak pucat, lalu masukkan minyak.",
-          "Tambahkan pisang lumat dan aduk rata.",
-          "Ayak tepung, baking powder, soda kue, dan garam; masukkan bertahap sambil diaduk lipat.",
-          "Tuang ke loyang dan panggang 40–45 menit sampai tusuk gigi bersih.",
-          "Dinginkan 15 menit sebelum dikeluarkan dan dipotong.",
-        ],
-        tips: "Pisang beku juga bisa dipakai. Simpan di wadah tertutup suhu ruang maksimal 2 hari atau kulkas 5 hari.",
-      },
-      {
-        id: "kaldu",
-        emo: "🥕",
-        img: "assets/Kaldu Sayur dari Sisa Dapur.jpg",
-        tag: "Batang sayur",
-        name: "Kaldu Sayur dari Sisa Dapur",
-        desc: "Rebus batang wortel dan seledri jadi kaldu gurih alami.",
-        time: "55 menit",
-        por: "±1,5 liter",
-        bahan: [
-          "2 gelas potongan sisa sayur bersih (batang wortel, seledri, daun bawang, kulit bawang bombay, bonggol brokoli)",
-          "2 liter air",
-          "1 sdt garam",
-          "5 butir lada",
-          "1 lembar daun salam",
-        ],
-        langkah: [
-          "Cuci semua sisa sayur sampai bersih.",
-          "Masukkan sayur, lada, dan daun salam ke panci bersama air.",
-          "Didihkan, lalu kecilkan api dan rebus 45 menit tanpa ditutup rapat.",
-          "Saring kaldu, lalu beri garam secukupnya.",
-          "Gunakan untuk sup, tumisan, atau masak nasi.",
-        ],
-        tips: "Hindari kulit kentang kehijauan dan sayur yang sudah busuk. Simpan di kulkas 4 hari atau beku sampai 3 bulan.",
-      },
-    ];
-    $("#recipes").innerHTML = recipes
-      .map(
-        (
-          r,
-        ) => `<div class="col-md-4"><div class="recipe" data-r="${r.id}" role="button">
- <div class="recipe-img"><span class="emo">${r.emo}</span><img src="${r.img}" alt="${r.name}" loading="lazy" onerror="this.remove()"></div>
- <small class="text-pb fw-bold">${r.tag}</small><h6 class="mt-1">${r.name}</h6><p>${r.desc}</p>
- <div class="small text-muted mb-2"><i class="bi bi-clock"></i> ${r.time} · <i class="bi bi-people"></i> ${r.por}</div>
- <span class="text-pb fw-bold small">Lihat resep lengkap <i class="bi bi-arrow-right"></i></span></div></div>`,
-      )
-      .join("");
-    document.querySelectorAll(".recipe").forEach(
-      (el) =>
-        (el.onclick = () => {
-          const r = recipes.find((x) => x.id === el.dataset.r);
-          $("#mTitle").textContent = r.name;
-          $("#mBody").innerHTML =
-            `<div class="recipe-img mb-3" style="height:190px"><span class="emo">${r.emo}</span><img src="${r.img}" alt="${r.name}" onerror="this.remove()"></div>
-  <p class="small text-muted"><i class="bi bi-clock"></i> ${r.time} · <i class="bi bi-people"></i> ${r.por}</p>
-  <h6 class="fw-bold">Bahan</h6><ul class="small">${r.bahan.map((b) => `<li>${b}</li>`).join("")}</ul>
-  <h6 class="fw-bold">Langkah</h6><ol class="small">${r.langkah.map((b) => `<li class="mb-1">${b}</li>`).join("")}</ol>
-  <div class="tips small"><b>Tips penyimpanan:</b> ${r.tips}</div>`;
-          modal.show();
-        }),
-    );
-
+    localStorage.setItem("pbUser", JSON.stringify(user));
     renderRole();
     renderGrid();
     after ? claim(after) : modal.hide();
@@ -529,16 +419,16 @@ $("#locate").onclick = () =>
             .bindPopup("Lokasimu")
             .openPopup();
         },
-        () => toast("Izin lokasi ditolak."),
+        () => toast("Izin lokasi ditolak.", true),
       )
-    : toast("Browser tidak mendukung lokasi.");
+    : toast("Browser tidak mendukung lokasi.", true);
 
 /* ===== Newsletter footer ===== */
 $("#footerNews").onsubmit = (e) => {
   e.preventDefault();
   const v = $("#footerEmail").value.trim();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
-    toast("Masukkan email yang valid.");
+    toast("Masukkan email yang valid.", true);
     return;
   }
   toast("Terima kasih sudah bergabung! (demo)");
@@ -562,31 +452,66 @@ document.querySelectorAll("[data-m]").forEach(
 );
 
 /* ===== Form mitra & relawan ===== */
-$("#postForm").addEventListener("change", () => {
-  const d = postForm.scheme.value === "diskon";
-  $("#priceBox").classList.toggle("d-none", !d);
-  $("#priceBox2").classList.toggle("d-none", !d);
-});
+const catEmojis = {
+  "Makanan Matang": "🍱",
+  "Roti & Bakery": "🥐",
+  "Sayur & Buah": "🥬",
+  Sembako: "📦",
+};
+const syncPriceFields = () => {
+  const form = $("#postForm");
+  const isDisc = form.scheme.value === "diskon";
+  $("#priceBox").classList.toggle("d-none", !isDisc);
+  $("#priceBox2").classList.toggle("d-none", !isDisc);
+};
+$("#postForm").addEventListener("change", syncPriceFields);
 $("#postForm").onsubmit = (e) => {
   e.preventDefault();
   const f = e.target;
-  const ok =
-    f.vendor.value &&
-    f.name.value &&
-    f.qty.value &&
-    f.exp.value &&
-    [...f.querySelectorAll(".chk")].every((c) => c.checked);
-  if (!ok) {
-    toast("Lengkapi form dan centang semua checklist keamanan.");
+  const vendor = f.vendor.value.trim();
+  const name = f.name.value.trim();
+  const qty = +f.qty.value;
+  const exp = +f.exp.value;
+  const isDisc = f.scheme.value === "diskon";
+  const orig = +f.orig.value;
+  const price = +f.price.value;
+  const allChecked = [...f.querySelectorAll(".chk")].every((c) => c.checked);
+  if (!vendor || !name || qty < 1 || exp < 1 || !allChecked) {
+    toast("Lengkapi form dan centang semua checklist keamanan.", true);
     return;
   }
-  toast("Surplus berhasil diposting (demo).");
+  if (isDisc && (orig <= 0 || price <= 0 || price >= orig)) {
+    toast("Isi harga asli dan harga diskon yang valid (diskon < harga asli).", true);
+    return;
+  }
+  items.unshift({
+    id: Date.now(),
+    name: `${qty} Porsi ${name}`,
+    vendor,
+    cat: f.cat.value,
+    type: f.scheme.value,
+    ...(isDisc ? { orig, price } : {}),
+    hrs: exp,
+    area: "Jabodetabek",
+    emo: catEmojis[f.cat.value] || "🍽️",
+    bg: "#e3f3e8",
+  });
+  renderGrid();
+  toast("Surplus berhasil diposting ke katalog (demo).");
   f.reset();
+  syncPriceFields();
 };
 $("#volForm").onsubmit = (e) => {
   e.preventDefault();
+  const f = e.target;
+  const name = f.name.value.trim();
+  const wa = f.wa.value.trim();
+  if (!name || !/^\+?[\d\s-]{8,16}$/.test(wa)) {
+    toast("Isi nama lengkap dan nomor WhatsApp yang valid.", true);
+    return;
+  }
   toast("Terima kasih! Tim kami akan menghubungi lewat WhatsApp.");
-  e.target.reset();
+  f.reset();
 };
 
 /* ===== Kalkulator dampak ===== */
@@ -602,7 +527,7 @@ const recipes = [
   {
     id: "puding",
     emo: "🍞",
-    img: "assets/Puding Roti Tawar Karamel.jpg",
+    img: "asset/Puding Roti Tawar Karamel.jpg",
     tag: "Roti sisa",
     name: "Puding Roti Tawar Karamel",
     desc: "Roti tawar keras jadi puding lembut dengan susu dan telur.",
@@ -630,7 +555,7 @@ const recipes = [
   {
     id: "bolu",
     emo: "🍌",
-    img: "assets/Bolu Pisang dari Pisang Sisa.jpg",
+    img: "asset/Bolu Pisang dari Pisang Sisa.jpg",
     tag: "Pisang sangat matang",
     name: "Bolu Pisang dari Pisang Sisa",
     desc: "Pisang berkulit menghitam justru paling manis untuk bolu.",
@@ -659,7 +584,7 @@ const recipes = [
   {
     id: "kaldu",
     emo: "🥕",
-    img: "assets/Kaldu Sayur dari Sisa Dapur.jpg",
+    img: "asset/Kaldu Sayur dari Sisa Dapur.jpg",
     tag: "Batang sayur",
     name: "Kaldu Sayur dari Sisa Dapur",
     desc: "Rebus batang wortel dan seledri jadi kaldu gurih alami.",

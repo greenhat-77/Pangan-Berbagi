@@ -23,16 +23,16 @@ Web site ini dibuat bertujuan karena setiap tahun jutaan ton makanan terbuang se
 
 ## Struktur Folder
 ```
-PanganBerbagi-Web/
-|-assets/
+Pangan-Berbagi/
+|-asset/
 |
 |-css/
 | |-style.css
 |
 |-docs/
-| |-Analisid Kebutuhan.md
+| |-Analisis Kebutuhan.md
 | |-Mockup.md
-| |-wireframe.md
+| |-Wireframe.md
 |
 |-js/
 | |-app.js
@@ -56,8 +56,9 @@ PanganBerbagi-Web/
 
 1. Unduh atau *clone* repositori:
    ```bash
-   git clone [https://github.com/greenhat-77/Pangan-Berbagi.git](https://github.com/greenhat-77/Pangan-Berbagi.git)
+   git clone https://github.com/greenhat-77/Pangan-Berbagi.git
    cd Pangan-Berbagi
+   ```
 
 2. Buka folder proyek menggunakan Visual Studio Code.
 
@@ -77,8 +78,7 @@ PanganBerbagi-Web/
 - Penyelarasan Target SDGs: Platform ini dirancang khusus untuk mendukung pencapaian SDG 2 (Zero Hunger) dan SDG 12 (Responsible Consumption & Production) melalui alur distribusi makanan layak konsumsi.
 
 ## Dokumentasi Project
-[Requirement Analysis](./docs/Analisis%20Kebutuhan.md)– Gambaran umum, target pengguna, kebutuhan fungsional, kebutuhan nonfungsional, dan struktur 
-proyek.
+[Requirement Analysis](./docs/Analisis%20Kebutuhan.md) – Gambaran umum, target pengguna, kebutuhan fungsional, kebutuhan nonfungsional, dan struktur proyek.
 
 [Wireframe](./docs/Wireframe.md) – Rancangan tata letak (wireframe), struktur alur antarmuka, dan tautan file kerangka desain di Figma.
 
@@ -86,7 +86,7 @@ proyek.
 
 ## URL Sitemap Project
 
-- https://drive.google.com/file/d/1Ak2rofu6gRkvSbj3gU9-utMrzgFMBBiH/view? usp=drive_link
+- https://drive.google.com/file/d/1Ak2rofu6gRkvSbj3gU9-utMrzgFMBBiH/view?usp=drive_link
 
 ## Tim Pengembang (Kelompok 5)
 

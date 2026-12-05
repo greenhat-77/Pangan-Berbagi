@@ -11,11 +11,11 @@ Dokumen ini memuat tampilan visual (*high-fidelity mockup*) antarmuka website **
 1. **Header & Navigasi**
    * Menampilkan logo **Pangan-Berbagi**, tautan navigasi utama (Beranda, Daftar Pangan, Alur Berbagi/Klaim, Edukasi/Tentang), dan tombol aksi utama.
 2. **Hero Section**
-   * Menyajikan pesan utama pengurangan sisa pangan (*food waste*) dan berbagi pangan yang menjembatani resto, toko, dan donatur dengan penerima manfaat secara 100% gratis maupun skema diskon murah[cite: 6].
+   * Menyajikan pesan utama pengurangan sisa pangan (*food waste*) dan berbagi pangan yang menjembatani resto, toko, dan donatur dengan penerima manfaat secara 100% gratis maupun skema diskon murah.
 3. **Katalog / Daftar Pangan**
    * Menampilkan *card* item makanan dengan foto asli, nama produk, informasi status/skema berbagi, dan tombol tindakan.
 4. **Alur & Edukasi Pengurangan Sisa Pangan**
-   * Menjelaskan langkah berbagi/klaim pangan serta informasi dampak pengurangan makanan terbuang[cite: 6].
+   * Menjelaskan langkah berbagi/klaim pangan serta informasi dampak pengurangan makanan terbuang.
 5. **Footer**
    * Memuat ringkasan platform, tautan navigasi cepat, dan informasi pendukung.
 

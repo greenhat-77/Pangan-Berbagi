@@ -69,9 +69,11 @@ a) Input Surplus oleh Mitra: Mitra restoran/toko roti masuk ke modul Salurkan Ma
 
 b) Publikasi & Pemfilteran Katalog: Produk yang diunggah langsung tampil pada Katalog Pangan Hibrida dalam tata letak responsif berbasis Bootstrap. Pengguna dapat memfilter item berdasarkan skema harga, kategori makanan (Roti, Makanan Matang, Sayur/Buah, Sembako), serta lokasi toko terdekat untuk memudahkan penjemputan mandiri.
 
--  Konsumen Umum memilih paket makanan berdiskon (50% - 70%), sedangkan Panti/Komunitas Sosial mengklaim paket donasi gratis (100%).
+c) Reservasi & Pembuatan Tiket QR Virtual:
 
--  Setelah reservasi dikonfirmasi, sistem secara otomatis menampilkan Tiket QR Virtual melalui komponen Bootstrap Modal yang memuat ID Tiket unik, lokasi toko, dan jadwal batas waktu pengambilan mandiri (self-pickup).
+- Konsumen Umum memilih paket makanan berdiskon (50% - 70%), sedangkan Panti/Komunitas Sosial mengklaim paket donasi gratis (100%).
+
+- Setelah reservasi dikonfirmasi, sistem secara otomatis menampilkan Tiket QR Virtual melalui komponen Bootstrap Modal yang memuat ID Tiket unik, lokasi toko, dan jadwal batas waktu pengambilan mandiri (self-pickup).
 
 d) Pengambilan Mandiri (Self-Pickup) & Verifikasi QR Dua Arah: Pengguna (konsumen umum maupun perwakilan panti/komunitas) datang langsung ke lokasi mitra/toko sesuai jadwal pada tiket. Petugas toko dan pengguna melakukan verifikasi kode QR dua arah untuk memastikan keabsahan klaim sebelum makanan diserahkan dan melewati batas waktu expiry.
 
@@ -81,7 +83,7 @@ f) Mekanisme Relawan (Rescue Heroes): Untuk memberikan layanan khusus berbasis k
 
 - Pendaftaran dan Validasi Relawan: Calon relawan mendaftar melalui formulir Gabung tim Rescue Heroes dengan mengisi nama lengkap, moda transportasi (seperti sepeda motor), dan nomor WhatsApp aktif untuk koordinasi operasional.
 
-- Pemilihan Misi Pengantaran ke Pos Pangan: Sistem menampilkan daftar misi berstatus Terbuka yang memuat informasi item makanan, jumlah porsi, lokasi penjemputan (mitra/donatur), titik tujuan Pos Pangan sekretariat RT/RW, atau warung mitra), serta estimasi jarak. Relawan dapat memilih dan mengambil tugas melalui tombol Ambil misi. (seperti balai warga,
+- Pemilihan Misi Pengantaran ke Pos Pangan: Sistem menampilkan daftar misi berstatus Terbuka yang memuat informasi item makanan, jumlah porsi, lokasi penjemputan (mitra/donatur), titik tujuan Pos Pangan (seperti balai warga, sekretariat RT/RW, atau warung mitra), serta estimasi jarak. Relawan dapat memilih dan mengambil tugas melalui tombol Ambil misi.
 
 - Penjemputan, Pengantaran, dan Verifikasi di Pos Pangan: Relawan mengambil paket pangan dari lokasi mitra sesuai jadwal sebelum batas waktu expiry dengan verifikasi tiket/kode reservasi, lalu mengantarkannya langsung ke titik Pos Pangan tujuan. Serah terima di Pos Pangan kemudian diverifikasi agar pangan dapat segera disalurkan atau diambil sesuai ketentuan pos setempat.
 
@@ -128,5 +130,5 @@ https://www.cnnindonesia.com/teknologi/20260929135258-641-1409499/buang-buang-ma
 Sumber & Tautan:
 https://investortrust.id/esg/118768/pangan-terbuang-ri-capai-48-juta-ton-kerugian-rp-551-triliun	
 
-Sumber & Tautan: https:
+Sumber & Tautan:
 https://nasional.kompas.com/read/2026/09/29/11000091/mengabaikan-makanan-meruntuhkan-masa-depan?page=2
