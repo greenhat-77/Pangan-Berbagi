@@ -27,7 +27,7 @@ Arah desain **PanganBerbagi** berfokus pada tampilan antarmuka yang bersih, sega
 ## 2. Design Foundation
 
 ### 2.1 Template Color Palette
-Palet warna **PanganBerbagi** disusun dalam gradasi nuansa hijau dan tosca dari terang ke gelap—dimulai dari `#F1FDF7` dan `#D1FAE5` untuk permukaan terang yang sejuk, berlanjut ke `#10B482`, `#0E9A87`, dan `#0F766E` sebagai identitas utama, lalu diperkaya oleh `#16A34A`, `#12873D`, `#10B981`, dan `#0D9467` pada tombol, aksi interaktif, serta elemen *newsletter* dan *hover*, hingga ditutup dengan warna hijau tua pekat `#0B3D2E` dan `#0B443C` untuk area gelap dan *footer* agar kontras visual terjaga sekaligus nyaman dibaca.
+Palet warna **PanganBerbagi** disusun dalam gradasi nuansa hijau dan tosca dari terang ke gelap dimulai dari `#F1FDF7` dan `#D1FAE5` untuk permukaan terang yang sejuk, berlanjut ke `#10B482`, `#0E9A87`, dan `#0F766E` sebagai identitas utama, lalu diperkaya oleh `#16A34A`, `#12873D`, `#10B981`, dan `#0D9467` pada tombol, aksi interaktif, serta elemen *newsletter* dan *hover*, hingga ditutup dengan warna hijau tua pekat `#0B3D2E` dan `#0B443C` untuk area gelap dan *footer* agar kontras visual terjaga sekaligus nyaman dibaca.
 
 * **Light Surface (`#F1FDF7` / `--pb-soft` `#F1F8F3`):** Warna terang lembut untuk permukaan latar penunjang (*section* edukasi, peta, *pill* wilayah, *chip* peran, dan kotak tips).
 * **Soft Tint (`#D1FAE5` / `#D9F2E0`):** Warna sorotan lembut, gradien halus pada *Hero*, serta lencana/label status ringan.
