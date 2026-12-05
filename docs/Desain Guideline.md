@@ -1,137 +1,148 @@
-# Desain Guideline PanganBerbagi
+# DESAIN GUIDELINE PANGAN BERBAGI
 
 ## 1. Desain Overview
 
-| Aspek | Keterangan |
-|---|---|
-| Nama Website | PanganBerbagi |
-| Konsep Website | Platform digital yang menghubungkan penyedia makanan surplus dengan masyarakat umum dan penerima bantuan sosial. Mendukung SDG 2 (*Zero Hunger*) melalui akses pangan, serta SDG 12 (*Responsible Consumption and Production*) melalui pemanfaatan makanan berlebih yang masih layak konsumsi. |
-| Tujuan Desain | Merancang website yang informatif dan mudah diakses agar pengguna dapat mencari, menyalurkan, dan memanfaatkan makanan surplus yang aman dan layak dikonsumsi. |
-| Target Pengguna | Mitra donatur/vendor makanan; penerima manfaat sosial (panti, dapur umum, lembaga sosial); konsumen umum; relawan Rescue Heroes; administrator sistem. |
+* **Nama Website:** PanganBerbagi
+* **Konsep Website:** Platform digital yang berfungsi sebagai penghubung antara penyedia makanan surplus dengan masyarakat umum serta kelompok penerima bantuan sosial melalui sistem penyaluran pangan yang berkelanjutan. Website ini dikembangkan sebagai bentuk dukungan terhadap *Sustainable Development Goals* (SDGs), khususnya **SDG 2 (Zero Hunger)** dalam meningkatkan akses dan ketahanan pangan, serta **SDG 12 (Responsible Consumption and Production)** melalui pemanfaatan makanan berlebih yang masih layak konsumsi untuk mengurangi limbah pangan.
+* **Tujuan Desain:** Merancang website yang informatif dan mudah diakses, sehingga pengguna dapat mencari, mendistribusikan, serta memanfaatkan makanan surplus yang masih aman dan layak untuk dikonsumsi.
+
+### Target Pengguna
+* **Mitra Donatur atau Vendor Makanan:** Pihak yang menyediakan dan menyalurkan makanan surplus.
+* **Penerima Manfaat Sosial:** Individu atau kelompok yang menerima bantuan makanan melalui jalur donasi.
+* **Konsumen Umum:** Masyarakat (diutamakan golongan kurang mampu) yang dapat memperoleh makanan surplus melalui jalur pembelian dengan harga yang lebih murah.
+* **Relawan Rescue:** Pihak yang membantu proses pengambilan dan pendistribusian makanan surplus.
+* **Administrator:** Pengelola sistem yang bertanggung jawab atas operasional, pengawasan, dan pengelolaan platform.
 
 ### Arah Desain
+Arah desain PanganBerbagi berfokus pada tampilan antarmuka yang bersih, ramah pengguna, dan mudah dipahami oleh berbagai kalangan, baik dari mitra donatur yang menyalurkan makanan, penerima manfaat dan konsumen umum, maupun relawan yang bekerja sama. Pendekatan visualnya menggabungkan nuansa hijau yang menenangkan sesuai tema, struktur tata letak bertingkat yang teratur, serta penyajian informasi yang jelas agar alur berbagi makanan terasa cepat dan meyakinkan.
 
-Antarmuka bersih, ramah pengguna, dan mudah dipahami oleh donatur, penerima, maupun relawan. Nuansa hijau dipadukan dengan tata letak modular per bagian dan informasi yang ringkas agar alur berbagi makanan terasa cepat dan meyakinkan.
+| Aspek Arah Desain | Keterangan |
+| :--- | :--- |
+| **Gaya Visual** | Bergaya modern, bersih, serta hangat dengan perpaduan warna hijau dan tosca. Permukaan memakai warna gelap (*dark section*) untuk penekanan gaya visual pada area penyaluran, pendaftaran relawan, dan footer, serta latar terang yang nyaman untuk dibaca. |
+| **Suasana / Mood** | Membuat tema segar dengan suasana kepedulian, keterpercayaan, dan penuh harapan yang selaras dengan misi mengurangi limbah pangan dan kepedulian membantu sesama. |
+| **Struktur Halaman** | Menggunakan tata letak modular yang disusun secara bertahap dan terstruktur, mulai dari Hero Section dan ringkasan statistik, edukasi mengenai urgensi pangan, katalog makanan surplus, peta lokasi pangan dan pos komunitas, panduan cara kerja, formulir penyaluran, modul relawan, hingga informasi resep berbasis konsep *Zero Waste*. |
+| **Hierarki** | Menggunakan kontras ukuran dan ketebalan huruf yang tegas pada judul, kartu informasi terpisah, serta *pill* / *badge* singkat yang bertujuan agar pengguna langsung menangkap inti informasi yang disampaikan. |
+| **UX (Pengalaman Pengguna)** | Alur navigasi yang jelas dan langsung ke tujuan, dilengkapi dengan filter pencarian dan tahapan *checklist* keamanan pangan yang mudah diikuti tanpa membingungkan pengguna. |
+| **Responsivitas** | Dirancang menggunakan sistem grid responsif agar tetap rapi dan proporsional di berbagai ukuran layar, mulai dari tampilan perangkat seluler hingga desktop. |
 
-| Aspek | Keterangan |
-|---|---|
-| Gaya Visual | Modern, bersih, dan hangat. Hijau sebagai warna utama, bagian gelap (*dark section*) untuk penekanan, latar terang agar nyaman dibaca, aksen oranye untuk diskon. |
-| Suasana | Segar, peduli, tepercaya, dan penuh harapan. |
-| Struktur Halaman | *Single page* (satu halaman landing) dengan navigasi anchor: Hero, Video Edukasi, Katalog, Peta Pangan, Cara Kerja, Salurkan Makanan, Relawan, Edukasi, Footer. |
-| Hierarki | Judul tebal berukuran besar, label kecil (*eyebrow*) di atas judul, dan kartu informasi terpisah. |
-| UX | Navigasi langsung ke tujuan; pencarian dan filter katalog; tiket QR; umpan balik melalui modal dan toast. |
-| Responsivitas | Memakai grid Bootstrap agar rapi dari ponsel sampai desktop. Desain Figma dibuat pada lebar 1440 px. |
+---
 
 ## 2. Desain Foundation
 
-Nilai pada dokumen ini mengikuti website yang sudah dibangun (index.html dan style.css). Palet warna utama dan sebagian besar radius sama dengan Figma.
+### 2.1 Template Color Palette
 
-### 2.1 Color Palette
+Palet warna PanganBerbagi menggunakan perpaduan warna hijau dan tosca dengan tingkatan dari warna terang hingga gelap:
+* **Warna Dasar Terang:** `#F1FDF7` dan `#D1FAE5` digunakan sebagai dasar tampilan yang memberikan kesan segar dan sejuk.
+* **Warna Identitas Utama:** `#10B482`, `#0E9A87`, dan `#0F766E` menjadi warna identitas utama website.
+* **Warna Pendukung:** `#16A34A`, `#12873D`, `#10B981`, dan `#0D9467` diterapkan pada tombol, elemen interaktif, bagian *newsletter*, serta efek *hover*.
+* **Warna Gelap:** `#0B3D2E` dan `#0B443C` digunakan pada area gelap (*dark section*) dan footer untuk menciptakan kontras visual yang seimbang serta menjaga kenyamanan pengguna saat membaca.
 
-| Hex | Fungsi |
-|---|---|
-| #16A34A | Primary (--pb): tombol, tautan aktif, ikon, eyebrow |
-| #0B3D2E | Dark (--pb-dark): bagian Salurkan, form relawan |
-| #0F1F17 | Ink (--ink): teks utama |
-| #F1F8F3 | Soft (--pb-soft): latar bagian, chip, tips |
-| #D9F2E0 | Gradasi radial Hero (Figma memakai #DBF0E0 untuk placeholder peta) |
-| #E3EEE7 | Border kartu |
-| #66786D | Teks sekunder pada kartu statistik, fakta, dan resep |
-| #F97316 | Pin Pos Pangan di peta |
-| #EA580C | Teks lencana diskon |
-| #12873D | Hover tombol utama |
-
-Footer memakai gradasi #0B443C, #0E3C3C, #10313A, #0F2230 dengan aksen #10B981. Teks .text-muted, lencana "Terbuka", lencana "Mitos", dan pesan error memakai warna bawaan Bootstrap.
+| Kategori Warna | Nama / Variabel | Kode HEX | Penggunaan Pada Desain |
+| :--- | :--- | :--- | :--- |
+| **Primary Brand** | Emerald Green | `#16A34A` / `#10B482` | Digunakan untuk warna identitas utama merek, tombol aksi utama (*primary CTA*), angka sorotan, dan ikon aktif. |
+| **Primary Hover** | Forest Green | `#12873D` / `#0E9A87` | Digunakan untuk warna interaksi saat kursor diarahkan (*hover*) pada tombol utama dan elemen interaktif. |
+| **Dark Surface** | Deep Forest | `#0B3D2E` / `#0F766E` | Digunakan untuk latar belakang bagian formulir penyaluran mitra, relawan, serta gradasi gelap pada footer. |
+| **Soft Tint** | Pale Mint | `#F1F8F3` / `#F1FDF7` | Digunakan untuk latar belakang *section* sekunder (edukasi, peta), *pill* wilayah, *chip* peran, dan kotak tips. |
+| **Accent Tint** | Mint Cream | `#D1FAE5` / `#D9F2E0` | Digunakan untuk sorotan latar lembut, lencana status, dan gradien halus pada Hero. |
+| **Accent Badge** | Warm Orange / Amber | `#EA580C` / `#F59E0B` | Penanda label diskon pada kartu makanan serta pin Pos Pangan di peta. |
+| **Neutral Base** | Base White & Dark Ink | `#FFFFFF` / `#0F1F17` | `#FFFFFF` untuk latar halaman dan kartu; `#0F1F17` (serta `#3B4B42` / `#66786D`) untuk keterbacaan teks utama dan sekunder. |
 
 ### 2.2 Typography
 
-Font website: **Plus Jakarta Sans** (Google Fonts; bobot 400, 500, 700, 800). Ukuran di bawah berlaku pada layar desktop (1 rem = 16 px).
+Seluruh tampilan pada website PanganBerbagi menggunakan jenis huruf **Inter** agar konsisten di tiap halaman yang menggunakan struktur *Multi-Page* sekaligus nyaman dibaca di berbagai ukuran layar.
 
-| Elemen | Ukuran | Bobot | Penggunaan |
-|---|---|---|---|
-| Display / H1 | 56 px, line-height 1.2 | 800 | Judul Hero |
-| H2 | 32 px, line-height 1.2 | 700 | Judul setiap bagian |
-| Angka statistik | 32 px | 800 | Kartu dampak di Hero |
-| Lead | 20 px | 300\* | Paragraf Hero |
-| H5 | 20 px | 700 / 500 | Judul form relawan dan Pos Pangan (700); judul langkah Cara Kerja (500) |
-| H6 | 16 px | 700 / 500 | Judul kartu makanan dan misi (700); judul resep (500) |
-| Body | 16 px, line-height 1.5 | 400 | Paragraf, label form, input |
-| Navigasi | 16 px | 500 | Menu navbar |
-| Tombol | 14 / 16 / 20 px | 700 | btn-sm / btn / btn-lg |
-| Small | 14 px | 400 | Keterangan kartu |
-| Eyebrow | 12,48 px, huruf kapital, spasi 0,08 em | 700 | Label di atas judul |
-| Lencana / timer | 12 / 11,52 px | 700 / 400 | Skema harga dan sisa waktu |
-
-\* Bobot 300 tidak dimuat dari Google Fonts, sehingga browser menampilkannya dengan bobot terdekat (400).
+| Elemen | Font Family | Font Weight | Ukuran | Penggunaan |
+| :--- | :--- | :--- | :--- | :--- |
+| **Heading 1** | Inter | Bold (700) | `46.46 px` | Digunakan untuk judul utama pada Hero untuk menyampaikan inti pesan website. |
+| **Heading 2** | Inter | Bold (700) | `28–32 px` | Digunakan untuk judul di setiap bagian utama halaman, seperti pilihan makanan tersedia atau salurkan pangan. |
+| **Heading 3** | Inter | SemiBold (600) | `18–20 px` | Digunakan untuk judul pada kartu makanan, pos pangan komunitas, dan sub-bagian konten. |
+| **Body Text** | Inter | Regular (400) | `14–16 px` | Digunakan untuk paragraf deskripsi, penjelasan alur, dan informasi pendukung. |
+| **Button & Navigation** | Inter | Medium (500) | `14 px` | Digunakan pada teks di bagian tombol, menu navigasi, dan tab filter. |
+| **Caption, Eyebrow & Badge** | Inter | Medium (500) | `12 px` | Digunakan untuk label *eyebrow* bagian atas judul, lencana *pill*, batas waktu (*timer*), serta keterangan pendukung pada kartu. |
 
 ### 2.3 Iconography
 
-Website memakai **Bootstrap Icons 1.11.3** (outline dan fill) serta emoji sebagai ilustrasi cadangan makanan dan resep.
+Ikon pada PanganBerbagi dirancang dengan tampilan garis (*outline*) dan/atau isian (*fill*) yang sederhana serta seragam, sehingga mudah dikenali dan dipahami oleh pengguna di setiap halaman website.
 
-| Kategori | Contoh | Penggunaan |
-|---|---|---|
-| Navigasi | list, person | Menu mobile, status pengguna |
-| Aksi | play-circle, play-fill, crosshair, lock, arrow-right | Video, lokasi saya, klaim terkunci, tautan resep |
-| Informasi | geo-alt-fill, clock, shop, people, box-seam, cloud-haze2 | Lokasi, waktu, mitra, statistik |
-| Status/keamanan | shield-check, patch-check-fill, 1/2/3-circle-fill | Keamanan pangan, langkah cara kerja |
-| Media sosial | instagram, youtube, tiktok | Footer |
+| Kategori Ikon | Gaya | Penggunaan |
+| :--- | :--- | :--- |
+| **Navigasi & Header** | Outline / Fill konsisten | Ikon logo, menu, profil, dan akses cepat pada bilah navigasi. |
+| **Aksi & Tombol (CTA)** | Outline / Fill tegas | Penanda tombol aksi utama, tambah posting, atau verifikasi/klaim. |
+| **Informasi & Metrik** | Outline tipis | Penanda lokasi, jumlah porsi, berat, batas waktu, atau statistik dampak. |
+| **Kategori & Status** | Outline / Glyph sederhana | Penanda kategori pangan, lencana status, dan kelengkapan keamanan pangan. |
 
 ### 2.4 Spacing & Grid System
 
-| Aspek | Penerapan |
-|---|---|
-| Container | Bootstrap .container: maks. 1320 px pada layar 1400 px ke atas (area isi 1296 px), 1140 px pada 1200-1399 px; padding samping 12 px. |
-| Breakpoint | sm 576, md 768, lg 992, xl 1200, xxl 1400 px |
-| Padding section | 48 px atas-bawah (py-5). Hero: 130 px atas, 70 px bawah (termasuk ruang navbar fixed). |
-| Gutter kolom | 8 px (g-2), 16 px (g-3), 24 px (g-4), 48 px (g-5) |
-| Judul ke konten | 24 px (mb-4) |
-| Offset anchor | scroll-padding-top 80 px |
-
-| Bagian | Susunan kolom desktop |
-|---|---|
-| Hero, Video | 6 : 6, gutter 48 px |
-| Katalog | 3 kartu per baris (col-lg-4), 2 pada md |
-| Peta | 8 : 4, gutter 24 px |
-| Cara Kerja, Resep | 3 kolom (col-md-4), gutter 24 px |
-| Salurkan Makanan | 5 : 7, gutter 48 px |
-| Relawan | 7 : 5, gutter 24 px; kartu misi 2 per baris, gutter 16 px |
-| Kalkulator, Mitos | 4 : 8 |
-
-Perataan: konten rata kiri, kecuali judul Cara Kerja yang rata tengah.
+| Aspek Spacing & Grid | Penerapan |
+| :--- | :--- |
+| **Jarak Elemen & Komponen** | Jarak rapat (`4–8 px`) untuk elemen berdekatan/label dan jarak sedang (`16–24 px`) antar kartu atau kolom isian. |
+| **Jarak Antar Section** | Jarak vertikal yang cukup (`40–64 px` atau lebih) agar tiap bagian halaman terpisah jelas dan tidak padat. |
+| **Struktur Grid (12 kolom)** | Menggunakan pembagian kolom seperti `col-6`, `col-md-4`, `col-md-6`, `col-lg-3`, `col-lg-4`, `col-lg-5`, `col-lg-6`, `col-lg-7`, dan `col-lg-8` agar susunan kartu dan formulir beradaptasi dari layar kecil ke layar lebar. |
+| **Perataan (Alignment)** | Konten pada bagian Hero, katalog, peta, formulir penyaluran, modul relawan, dan edukasi disusun dengan perataan kiri (*left-aligned*) agar lebih mudah dibaca dan dipahami. Sementara itu, judul pada bagian *Cara Kerja* menggunakan perataan tengah (*center-aligned*) untuk memberikan tampilan yang lebih terstruktur. |
 
 ### 2.5 Radius & Shadow
 
-| Radius | Penggunaan |
-|---|---|
-| 999 px | Tombol, pill, lencana, chip pengguna |
-| 24 px | Modal |
-| 20 px (--r) | Kartu, form, peta, video |
-| 18 px | Tiket QR |
-| 16 px | Kartu fakta, Pos Pangan, foto resep |
-| 14 px | Input, pilihan skema, checklist, accordion |
-| 12 px | Kotak tips |
-| 10 px | Input dan tombol newsletter |
+Penggunaan sudut membulat (*border-radius*) dan efek bayangan lembut (*shadow*) bertujuan untuk memperjelas perbedaan lapisan antarmuka sekaligus menciptakan tampilan yang lebih modern, nyaman, dan ramah bagi pengguna.
 
-| Shadow | Penggunaan |
-|---|---|
-| 0 8px 24px rgba(22,163,74,.08) | Kartu statistik |
-| 0 14px 30px rgba(22,163,74,.14) | Hover kartu makanan dan resep (naik 4 px) |
-| 0 20px 40px rgba(0,0,0,.12) | Video |
-| 0 10px 30px rgba(0,0,0,.10) | Peta |
+* **Radius Kapsul (`999px`):** Diterapkan pada tombol utama dan sekunder (`.btn-pb`, `.btn-outline-pb`), lencana wilayah (*pill*), lencana skema (`.badge-pb`), penghitung waktu (*timer*), serta indikator peran pengguna (`.role-chip`).
+* **Radius Menengah (`10px–16px`):** 
+  * `10px` pada tombol buletin footer.
+  * `12px` pada kotak tips edukasi (`.tips`).
+  * `14px` pada bidang input (`.pb-input`), pilihan skema (`.scheme`), kotak checklist (`.check-box`), dan accordion.
+  * `16px` pada kartu fakta (`.fact`), kartu pos pangan (`.pos`), dan gambar resep (`.recipe-img`).
+* **Radius Besar (`18px–24px`):** 
+  * `20px` (`var(--r)`) ditetapkan sebagai standar utama pada kartu statistik (`.stat`), kartu makanan (`.food`), kartu langkah (`.step`), kartu formulir (`.card-pb`), kartu misi (`.mission`), kartu resep (`.recipe`), bingkai video (`.video-box`), dan peta (`#map`).
+  * `18px` pada tiket QR (`.ticket`).
+  * `24px` pada jendela dialog modal (`.pb-modal`).
+* **Bayangan (Shadow) dan Elevasi:** 
+  * Bayangan halus bernuansa hijau pada stat (`0 8px 24px rgba(22, 163, 74, .08)`).
+  * Efek melayang saat kursor diarahkan (`translateY(-4px)`) dengan bayangan `0 14px 30px rgba(22, 163, 74, .14)` pada kartu makanan dan resep.
+  * Cincin fokus hijau pada kolom input.
+  * Bayangan lebih tegas pada peta (`0 10px 30px rgba(0, 0, 0, .1)`) dan bingkai video (`0 20px 40px rgba(0, 0, 0, .12)`).
 
-## 3. Komponen
+---
 
-| Komponen | Spesifikasi |
-|---|---|
-| Navbar | Fixed, putih 90% dengan blur 10 px, garis bawah #E6EFE9, logo tinggi 40 px |
-| Tombol utama | Latar #16A34A, teks putih 700, padding 8,8 x 22,4 px, tanpa border |
-| Tombol outline | Border 2 px #16A34A, teks hijau, radius 999 px |
-| Input | Border 1 px #DBE7DF, padding 11,2 x 16 px; fokus: border hijau dan ring 3,2 px |
-| Kartu statistik | Padding 20,8 px, border #E3EEE7, ikon 24 px |
-| Kartu makanan | Foto tinggi 140 px, isi 16 x 17,6 px, lencana dan timer di atas foto |
-| Kartu langkah | Padding 25,6 px, ikon angka 32 px |
-| Form | Padding 25,6 px |
-| Kartu misi | Padding 19,2 px, lencana status, jarak, rute, tombol selebar kartu |
-| Kartu resep | Padding 19,2 px, foto tinggi 170 px |
-| Peta | Leaflet + OpenStreetMap, tinggi 480 px; pin hijau (surplus), oranye (Pos Pangan) |
-| Footer | Padding 64 px atas, 24 px bawah; logo tinggi 52 px; teks 13,6 px |
+## 3. Panduan Antarmuka (User Interface)
+
+### 3.1 Pustaka Komponen (Component Library)
+
+Pustaka komponen PanganBerbagi menyatukan elemen visual dan fungsional agar tampilan antarmuka tetap konsisten di seluruh halaman:
+
+* **Tombol dan Kontrol Pilihan:** 
+  * Tombol utama berbentuk kapsul hijau (`.btn-pb`) untuk aksi inti seperti *Salurkan Makanan*, *Cari Makanan Surplus*, *Publish Donasi Makanan*, *Daftar Relawan*, dan *Hitung*.
+  * Tombol garis tepi (`.btn-outline-pb`) untuk aksi pendukung seperti *Tonton Kenapa* dan *Lokasi saya*.
+  * Kartu pilihan skema (`.scheme`) untuk memilih penyaluran 100% gratis bagi panti atau dapur umum maupun diskon 50–70% bagi masyarakat umum.
+* **Kartu Informasi dan Konten:** 
+  * Kartu statistik (`.stat`) dan kartu fakta (`.fact`) untuk menyajikan capaian penyelamatan pangan serta data timbulan sampah makanan nasional.
+  * Kartu makanan (`.food`) yang memuat visual pangan, lencana skema (`.g` untuk gratis dan `.d` untuk diskon), penghitung waktu kedaluwarsa, nama produk, informasi mitra atau lokasi, harga coret (`.old`), serta tombol klaim atau reservasi.
+  * Kartu seragam beradius `16–20px` untuk alur langkah (`.step`), tugas relawan (`.mission`), titik pos komunitas (`.pos`), dan resep olahan sisa bahan dapur (`.recipe`).
+* **Formulir, Filter, Modal, dan Notifikasi:** 
+  * Bilah filter katalog dengan input kata kunci (`#q`) serta filter skema (`#fType`), kategori (`#fCat`), dan wilayah Jabodetabek (`#fArea`).
+  * Formulir penyaluran (`#postForm`) dan pendaftaran relawan (`#volForm`) yang menyediakan isian teks atau angka, pilihan kategori atau moda transportasi, kolom harga dinamis saat skema diskon aktif, *checklist* standar keamanan pangan BPOM (`.check-box`), fitur unggah foto (PNG/JPG maksimal 5 MB), serta kolom langganan buletin di footer (`.footer-news`).
+  * Kalkulator konversi berat pangan (`#kg`), accordion mitos versus fakta (`#mitos`), dan kotak saran praktis (`.tips`).
+  * Modal tiket QR (`#claimModal` dan `.ticket`) untuk proses klaim maupun notifikasi singkat di sudut kanan bawah (`#toast`).
+
+### 3.2 Struktur Situs dan Desain Halaman
+
+Tata letak halaman PanganBerbagi disusun secara berurutan dari atas ke bawah dengan navigasi tautan bagian (*anchor navigation*) dan guliran halus (*smooth scroll*):
+
+1. **Header dan Navigasi (`.pb-nav`):**
+   Bilah navigasi tetap di bagian atas (*fixed-top*) dengan efek *backdrop-blur*, menampilkan logo `images/Logo.svg` di sisi kiri, tautan navigasi (*Makanan*, *Peta*, *Cara Kerja*, *Relawan*, *Edukasi*) di bagian tengah, serta tombol utama *Salurkan Makanan* di sisi kanan.
+2. **Hero Section (`#beranda.hero`):**
+   Menampilkan lencana cakupan wilayah *Melayani Jabodetabek*, judul utama *"Selamatkan makanan, bantu sesama."*, ringkasan platform, tombol *Cari Makanan Surplus* dan *Tonton Kenapa*, serta empat kartu metrik dampak di sisi kanan (kilogram pangan diselamatkan, porsi terdistribusi, ton emisi $CO_2$ terhindarkan, dan jumlah mitra restoran atau toko).
+3. **Urgensi dan Video Edukasi (`#video`):**
+   Menggabungkan pemutar video berasio 16:9 di sisi kiri dengan uraian urgensi SDG 2 dan SDG 12 serta empat kartu data Bappenas dan KLHK (SIPSN) di sisi kanan.
+4. **Katalog Pangan Hibrida (`#makanan`):**
+   Menampilkan indikator status verifikasi pengguna (`#roleChip`), kolom pencarian dan filter (skema, kategori, wilayah), serta kisi kartu makanan surplus secara *real-time*.
+5. **Peta Pangan dan Pos Pangan Komunitas (`#peta`):**
+   Menyajikan peta interaktif (`#map`) yang menandai titik makanan surplus (pin hijau) dan Pos Pangan (pin oranye), berdampingan dengan daftar Pos Pangan Komunitas dan tombol *Lokasi saya*.
+6. **Alur Cara Kerja (`#cara`):**
+   Merangkum tiga tahap utama penggunaan sistem, yaitu: (1) mitra mengunggah pangan surplus, (2) verifikasi serta reservasi melalui klaim panti, reservasi diskon warga, dan penerbitan tiket QR, serta (3) penjemputan atau pengantaran oleh relawan Rescue.
+7. **Modul Salurkan Makanan (`#salurkan`):**
+   Bagian berlatar gelap (`--pb-dark`) yang memadukan ajakan serta panduan higienitas mitra di sisi kiri dengan formulir unggah pangan surplus (`#postForm`) di sisi kanan mencakup identitas donatur atau makanan, jumlah porsi, batas kedaluwarsa, pilihan skema gratis atau diskon, *checklist* BPOM, dan unggah foto.
+8. **Modul Relawan (`#relawan`):**
+   Menampilkan daftar misi penjemputan atau pengantaran pangan (`#missions`) di sisi kiri dan formulir pendaftaran relawan *Rescue Heroes* (`#volForm`) berisi nama, moda transportasi, serta nomor WhatsApp di sisi kanan.
+9. **Modul Edukasi (`#edukasi`):**
+   Menyediakan kartu resep olahan sisa bahan dapur (*zero-waste*), kalkulator konversi dampak penyelamatan pangan (kilogram ke porsi dan emisi $CO_2$), serta accordion mitos dan fakta seputar kedaluwarsa maupun sisa makanan.
+10. **Footer (`.footer`):**
+    Bagian penutup bergradasi gelap yang memuat logo `images/Logo.svg`, deskripsi misi *Zero Hunger*, formulir buletin (*Tetap Terhubung dengan Aksi Pangan*), tautan navigasi utama, kontak resmi (email, WhatsApp, media sosial), serta informasi hak cipta proyek.
